@@ -1,0 +1,17 @@
+{
+  "folders": [
+    {
+      "path": "codequest-kids"
+    }
+  ],
+  "settings": {
+    "editor.formatOnSave": true,
+    "files.exclude": {
+      "**/.next": true
+    },
+    "search.exclude": {
+      "**/.next": true,
+      "**/node_modules": true
+    }
+  }
+}
